@@ -1,13 +1,9 @@
 ### Hi there 👋
 
 <h1 align="center">Hi 👋, I'm Francisco</h1>
-<h3 align="center">I am a data scientist and a almost-sociologist. A huge data-enthusiast and passionate computer person from Argentina.</h3>
+<h3 align="center">A huge data-enthusiast and passionate computer person from Argentina.</h3>
 
-- 🔭 I’m currently working on **QXM data structure**
-
-- 🌱 I’m currently learning **cloud computing**
-
-- 📫 How to reach me **fgarciarosales10@gmail.com**
+- 📫 Reach me! **fgarciarosales10@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
